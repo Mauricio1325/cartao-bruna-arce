@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+    <title>Dra. Bruna Arce - Estética Natural</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        estetica: {
+                            light: '#e3c0bf',
+                            dark: '#d56a68', // Cor de destaque principal (CTA, bordas, ícones)
+                            background: '#1c1c1c', // Cor base escura para o fundo
+                        }
+                    },
+                    fontFamily: { sans: ['Montserrat', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { font-family: 'Montserrat', sans-serif; background-color: #1c1c1c; }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        .fade-in { animation: fadeIn 0.8s ease-out forwards; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="antialiased text-gray-200">
+
+    <div class="fixed inset-0 z-0">
+        <div class="absolute inset-0 bg-cover bg-center opacity-50" style="background-image: url('fundo.jpg');"></div>
+        <div class="absolute inset-0 bg-estetica-background/60"></div>
+    </div>
+
+    <main class="relative z-10 flex min-h-screen items-center justify-center p-4">
+        <div class="w-full max-w-md glass-panel rounded-3xl overflow-hidden fade-in shadow-2xl">
+            
+            <div class="h-1.5 w-full bg-gradient-to-r from-transparent via-estetica-dark to-transparent"></div>
+
+            <div class="p-6 text-center">
+                <div class="relative inline-block mb-4">
+                    <img src="cliente.jpg" alt="Dra. Bruna Arce" class="w-32 h-32 rounded-full border-4 border-estetica-dark object-cover shadow-2xl" />
+                </div>
+                
+                <h1 class="text-2xl font-bold text-white tracking-wide">Dra. Bruna Arce</h1>
+                <h2 class="text-xs font-semibold text-estetica-light uppercase tracking-widest mt-1">Especialista em Estética Natural</h2>
+                <p class="text-gray-300 text-sm mt-3 px-4 italic leading-relaxed">"Excelência em estética avançada para resultados reais."</p>
+
+                <div class="grid grid-cols-2 gap-3 mt-6">
+                    <a href="https://wa.me/5513981120638" target="_blank" class="flex flex-col items-center p-3 bg-white/5 border border-white/10 rounded-xl hover:border-estetica-dark transition-all">
+                        <i class="fa-brands fa-whatsapp text-2xl text-estetica-dark mb-1"></i>
+                        <span class="text-[10px] uppercase font-bold">WhatsApp</span>
+                    </a>
+                    <a href="https://www.instagram.com/dra.brunaarce/" target="_blank" class="flex flex-col items-center p-3 bg-white/5 border border-white/10 rounded-xl hover:border-estetica-dark transition-all">
+                        <i class="fa-brands fa-instagram text-2xl text-estetica-dark mb-1"></i>
+                        <span class="text-[10px] uppercase font-bold">Instagram</span>
+                    </a>
+                    <a href="mailto:contato@brunaarceestetica.com.br" class="flex flex-col items-center p-3 bg-white/5 border border-white/10 rounded-xl hover:border-estetica-dark transition-all">
+                        <i class="fa-regular fa-envelope text-2xl text-estetica-dark mb-1"></i>
+                        <span class="text-[10px] uppercase font-bold">E-mail</span>
+                    </a>
+                    <a href="http://www.brunaarceestetica.com.br" target="_blank" class="flex flex-col items-center p-3 bg-white/5 border border-white/10 rounded-xl hover:border-estetica-dark transition-all">
+                        <i class="fa-solid fa-globe text-2xl text-estetica-dark mb-1"></i>
+                        <span class="text-[10px] uppercase font-bold">Site</span>
+                    </a>
+                </div>
+
+                <div class="mt-6">
+                    <button onclick="downloadVCard()" class="w-full py-4 bg-estetica-dark text-white font-bold rounded-xl shadow-lg hover:scale-[1.02] transition-all flex items-center justify-center gap-2 active:scale-95">
+                        <i class="fa-solid fa-user-plus"></i> AGENDAR CONSULTA
+                    </button>
+                </div>
+
+                <div class="mt-8 text-left">
+                    <h3 class="text-[10px] font-bold text-estetica-light uppercase mb-3 ml-1">Tratamentos de alta performance com foco em bem-estar e autoestima.</h3>
+                    <div class="relative rounded-2xl overflow-hidden group">
+                        <img src="negocio.jpg" alt="Tratamentos de Estética" class="w-full h-40 object-cover group-hover:scale-105 transition-transform duration-700" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-estetica-background/90 to-transparent p-4 flex flex-col justify-end">
+                            <h4 class="text-white font-bold text-sm">Clínica de Estética Avançada</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex justify-center gap-6 mt-8 opacity-70">
+                    <a href="https://www.instagram.com/dra.brunaarce/" class="hover:text-estetica-dark"><i class="fa-brands fa-instagram text-xl"></i></a>
+                    <a href="https://maps.app.goo.gl/kh8d7GjVXSLQVUvw5" class="hover:text-estetica-dark"><i class="fa-solid fa-map-location-dot text-xl"></i></a>
+                </div>
+                <p class="text-[9px] text-gray-500 mt-6 tracking-widest uppercase">© 2025 Mar.amaral. Todos os direitos reservados</p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function downloadVCard() {
+            const vCardData = [
+                'BEGIN:VCARD', 'VERSION:3.0',
+                'FN:Dra. Bruna Arce',
+                'ORG:Bruna Arce Estética',
+                'TITLE:Especialista em Estética Natural',
+                'TEL;TYPE=CELL:+5513981120638',
+                'EMAIL:contato@brunaarceestetica.com.br',
+                'URL:www.brunaarceestetica.com.br',
+                'END:VCARD'
+            ].join('\n');
+            const blob = new Blob([vCardData], { type: 'text/vcard;charset=utf-8' });
+            const url = window.URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url; link.setAttribute('download', 'Dra_Bruna_Arce.vcf');
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+    </script>
+</body>
+</html>
